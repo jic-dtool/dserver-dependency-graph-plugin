@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "dserver-dependency-graph-plugin"
-description = "dserver plugin for receiving s3 notifications on updated objects."
+description = "dserver plugin for querying dataset dependency graphs"
 readme = "README.rst"
 license = {text = "MIT"}
 authors = [
@@ -14,7 +14,7 @@ dynamic = ["version"]
 requires-python = ">=3.10"
 dependencies = [
     "dtoolcore>=3.18.0",
-    "dservercore>=0.20.0",
+    "dservercore>=0.22.0",
     "pymongo",
 ]
 
